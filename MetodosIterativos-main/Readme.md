@@ -5,8 +5,7 @@
 * **Carrera:** Ingeniería en Sistemas Computacionales
 * **Materia:** Métodos Numéricos (SCC-1017)
 * **Docente:** M.I. Víctor Hugo Vásquez Herrera
-* **Alumno:** Vann Lucca Mata Hernández
-* **Fecha:** Octubre 2026
+* **Alumno:** Luis Antonio Zárate Romero
 
 ---
 
